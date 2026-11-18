@@ -1,0 +1,432 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "82be1943-b37d-49be-9dfa-a31bcf2b4a1f")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 162.56 104.14)
+		(size 31.75 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "279ce1f2-cce7-4918-8478-ecdd325e0f27")
+		(property "Sheetname" "MicroSD"
+			(at 162.56 103.4284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MicroSD.kicad_sch"
+			(at 162.56 139.0146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" passive
+			(at 162.56 107.95 180)
+			(uuid "1659921c-ca98-4567-8492-7b195e1b9dce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CLK" bidirectional
+			(at 162.56 111.76 180)
+			(uuid "7b83371c-af46-4ea1-b8da-32b6c523c6a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "CMD" bidirectional
+			(at 162.56 114.3 180)
+			(uuid "96307d71-cf35-4ac1-8d21-01d2e3acb7fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DAT0" bidirectional
+			(at 162.56 116.84 180)
+			(uuid "1dfc9093-6a9f-4558-beae-64e4127fb5d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DAT1" bidirectional
+			(at 162.56 119.38 180)
+			(uuid "7378552e-584a-4d26-9fbd-7cf518979fc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DAT2" bidirectional
+			(at 162.56 121.92 180)
+			(uuid "7cd643e0-2c37-424f-a2bf-737a95fea595")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DAT3" bidirectional
+			(at 162.56 124.46 180)
+			(uuid "a7a5ebb9-4832-4a5b-bbdf-2c3b485297f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DET_1" output
+			(at 162.56 128.27 180)
+			(uuid "aefa8c99-f769-45fe-97fb-a892171845ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DET_2" output
+			(at 162.56 130.81 180)
+			(uuid "e9485b26-e14a-4d97-81a2-146d5095d2ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 162.56 134.62 180)
+			(uuid "a5fa2f06-8c2d-47d1-8985-87cc314d8fec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Modular-Emulator"
+				(path "/82be1943-b37d-49be-9dfa-a31bcf2b4a1f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 40.64)
+		(size 41.91 45.72)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "3c9b3eae-f305-4911-b22e-54e4824abb23")
+		(property "Sheetname" "Power Management"
+			(at 105.41 39.9284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 105.41 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+1V1" passive
+			(at 147.32 44.45 0)
+			(uuid "30f694cd-c1f5-43c4-950c-c086857d0192")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+3V3" passive
+			(at 147.32 48.26 0)
+			(uuid "56811f8e-38c3-4e3b-a514-bcd7fecbeda0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V" passive
+			(at 147.32 52.07 0)
+			(uuid "0a4702c1-721b-4b1a-a9c8-9d2f68a2ec09")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "12V" passive
+			(at 147.32 55.88 0)
+			(uuid "98cf61bc-a772-4af8-8d27-8e8ed33ecfb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "12VIN" passive
+			(at 105.41 44.45 180)
+			(uuid "fe49ea2b-0eac-4453-a59f-ccd74b5dddd8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ALERT_1V1" output
+			(at 147.32 59.69 0)
+			(uuid "c2b3a156-9b4b-454c-bc0d-b15ad1674ecc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ALERT_3V3" output
+			(at 147.32 63.5 0)
+			(uuid "a2a7b68f-34d2-4e96-8668-fffd839367ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ALERT_5V" output
+			(at 147.32 67.31 0)
+			(uuid "4bb73391-ff96-445d-9e1b-7b7df273f293")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ALERT_12V" output
+			(at 147.32 71.12 0)
+			(uuid "a8212e38-07f8-423e-91e5-67670ad5f802")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PG" output
+			(at 147.32 74.93 0)
+			(uuid "cf3cb181-eca1-4c6d-a3b2-5b843505e074")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" input
+			(at 147.32 78.74 0)
+			(uuid "c5690d49-2326-4043-926b-eccd8a77f45f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" bidirectional
+			(at 147.32 82.55 0)
+			(uuid "f0c3a01c-585a-4c76-9e99-eaa7ba4c6781")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "GND" passive
+			(at 105.41 82.55 180)
+			(uuid "28a2989a-44a5-466f-9734-5fd9e0304747")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Modular-Emulator"
+				(path "/82be1943-b37d-49be-9dfa-a31bcf2b4a1f"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 105.41 101.6)
+		(size 41.91 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "77fc31c4-8af6-46c3-a0d9-0504ec03153b")
+		(property "Sheetname" "System Management MCU"
+			(at 105.41 100.8884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "System_Management.kicad_sch"
+			(at 105.41 142.8246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3V3" passive
+			(at 105.41 105.41 180)
+			(uuid "21d19c46-22ed-48a3-976c-783c98374514")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "GND" passive
+			(at 105.41 138.43 180)
+			(uuid "99200240-9ed6-441b-9bf1-0d9a48068f56")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Modular-Emulator"
+				(path "/82be1943-b37d-49be-9dfa-a31bcf2b4a1f"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 41.91 73.66)
+		(size 44.45 48.26)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1.0000)
+		)
+		(uuid "d9c646f8-3346-4725-b7e1-5d319aef1011")
+		(property "Sheetname" "FPGA (CPU)"
+			(at 41.91 72.9484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "FPGA.kicad_sch"
+			(at 41.91 122.5046 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Modular-Emulator"
+				(path "/82be1943-b37d-49be-9dfa-a31bcf2b4a1f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

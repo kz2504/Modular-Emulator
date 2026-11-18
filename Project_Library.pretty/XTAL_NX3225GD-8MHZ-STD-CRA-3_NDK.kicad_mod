@@ -1,0 +1,263 @@
+(footprint "XTAL_NX3225GD-8MHZ-STD-CRA-3_NDK"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(tags "NX3225GD-8MHZ-STD-CRA-3 ")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "1146db7b-7609-4736-b6f1-c40eac0b13d0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "XTAL_NX3225GD-8MHZ-STD-CRA-3_NDK"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8f66725c-5c9e-4c6b-82c0-b59ec112000a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4b135b87-60bc-4025-bc1c-64745ba6f2f7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "873b006e-2f4a-4c62-bc35-bd5bbfdb00da")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.905 -1.5494)
+		(end 1.905 -1.5494)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "55fc3445-6eb0-4f85-a34d-ea15e98f4d93")
+	)
+	(fp_line
+		(start -1.905 -1.4478)
+		(end -1.905 -1.5494)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "02378a4b-d269-469d-bff0-435b5f99af57")
+	)
+	(fp_line
+		(start -1.905 -1.4478)
+		(end -1.905 -1.4478)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "15327c93-12c4-43ba-a191-641250aa0373")
+	)
+	(fp_line
+		(start -1.905 1.4478)
+		(end -1.905 -1.4478)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f26055f6-c5bc-40f3-9299-0d9264283857")
+	)
+	(fp_line
+		(start -1.905 1.4478)
+		(end -1.905 1.4478)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2e0f1f9d-3f7e-4cc8-a10f-32cb675616f5")
+	)
+	(fp_line
+		(start -1.905 1.5494)
+		(end -1.905 1.4478)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1dd5860c-e7a0-4c87-91cb-e1260eb405cf")
+	)
+	(fp_line
+		(start 1.905 -1.5494)
+		(end 1.905 -1.4478)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d67e89e3-b11d-449e-8234-3a00721cb40f")
+	)
+	(fp_line
+		(start 1.905 -1.4478)
+		(end 1.905 -1.4478)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8e66d475-a4b0-437d-b170-b99d5bc17466")
+	)
+	(fp_line
+		(start 1.905 -1.4478)
+		(end 1.905 1.4478)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5953e2d1-7a24-4c01-850d-4c4f3b60c9cd")
+	)
+	(fp_line
+		(start 1.905 1.4478)
+		(end 1.905 1.4478)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4b871e91-b016-4667-bb91-3473989bf17f")
+	)
+	(fp_line
+		(start 1.905 1.4478)
+		(end 1.905 1.5494)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "60d95ff6-b7d6-4cb6-844f-6cb09f017855")
+	)
+	(fp_line
+		(start 1.905 1.5494)
+		(end -1.905 1.5494)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4769f167-f9c3-4db7-b70b-39c3aa55338d")
+	)
+	(fp_line
+		(start -1.651 -1.2954)
+		(end -1.651 1.2954)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "100a7fd1-a5e2-4035-a0c7-3b408960a024")
+	)
+	(fp_line
+		(start -1.651 1.2954)
+		(end 1.651 1.2954)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "01046635-cd9f-4433-96c0-6a7d40c44efb")
+	)
+	(fp_line
+		(start 1.651 -1.2954)
+		(end -1.651 -1.2954)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0c4bb45e-cf3b-4b16-881b-90ef88564e3a")
+	)
+	(fp_line
+		(start 1.651 1.2954)
+		(end 1.651 -1.2954)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ade67022-46e1-4ec4-b75c-2d22fbe2e306")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0 0)
+		(stroke
+			(width 0.0254)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b92b9cff-7f4a-4aca-9255-57337b0bb1ad")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "150fa988-d04d-4406-ac84-c60116f1ba4d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.9525 0)
+		(size 1.2954 2.3876)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fd1127cf-a5ec-4211-96b4-a41d588a8913")
+	)
+	(pad "2" smd rect
+		(at 0.9525 0)
+		(size 1.2954 2.3876)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "b387106e-7b16-4f0e-9602-6ddb18ac9b4d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Models/XTAL_NX3225GD-8MHZ-STD-CRA-3_NDK.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

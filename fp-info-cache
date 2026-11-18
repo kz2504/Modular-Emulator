@@ -1,4 +1,4 @@
-27095547747794129
+27100932034753409
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -94647,6 +94647,13 @@ Potentiometer vertical vishay
 3
 3
 Project_Library
+AMPHENOL_10067099-200LF
+
+
+0
+12
+12
+Project_Library
 IND_1217AS-H-4R7N=P3
 
 
@@ -94688,6 +94695,20 @@ TPS563203DRLR
 0
 6
 6
+Project_Library
+TSOP-54_11P96X22P35_ALL
+
+AS4C8M16SA-7TCN 
+0
+54
+54
+Project_Library
+XTAL_NX3225GD-8MHZ-STD-CRA-3_NDK
+
+NX3225GD-8MHZ-STD-CRA-3 
+0
+2
+2
 RF
 Skyworks_SKY13575_639LF
 http://www.skyworksinc.com/uploads/documents/SKY13575_639LF_203270D.pdf

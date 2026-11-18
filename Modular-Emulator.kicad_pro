@@ -733,6 +733,14 @@
     [
       "77fc31c4-8af6-46c3-a0d9-0504ec03153b",
       "System Management MCU"
+    ],
+    [
+      "279ce1f2-cce7-4918-8478-ecdd325e0f27",
+      "MicroSD"
+    ],
+    [
+      "2cec2f84-f2a9-4da5-bf03-13dc35d8ae17",
+      "SDRAM"
     ]
   ],
   "text_variables": {}

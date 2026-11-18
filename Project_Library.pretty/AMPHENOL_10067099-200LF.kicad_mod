@@ -1,0 +1,311 @@
+(footprint "AMPHENOL_10067099-200LF"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -2.525 -5.385 0)
+		(layer "F.SilkS")
+		(uuid "338cb04c-4220-4edd-9e1c-13d80933168d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "AMPHENOL_10067099-200LF"
+		(at 8.905 -3.885 0)
+		(layer "F.Fab")
+		(uuid "70eb9fb0-c20e-4401-b810-233c631e7226")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bc245c72-27bf-4428-b787-840de9e980ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "42b5a7b1-f518-4cb5-ba15-e00346af76f3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -5.7 -2.75)
+		(end -5.7 -1.16)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a02313a7-0b11-425a-a540-50a8c470ade5")
+	)
+	(fp_line
+		(start -5.7 -2.75)
+		(end 5.7 -2.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "73b9cefe-343f-449a-9bcb-c0b2298dc6e8")
+	)
+	(fp_line
+		(start -4.38 2.75)
+		(end 3.68 2.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "889be5df-7b3d-41d5-88b5-7f87051b2334")
+	)
+	(fp_line
+		(start 5.27 2.75)
+		(end 5.7 2.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6da14971-435f-49a3-afd5-0f8c638274f5")
+	)
+	(fp_line
+		(start 5.7 -2.75)
+		(end 5.7 -0.72)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3ce2d188-bf46-45dc-a893-455c02a1771b")
+	)
+	(fp_line
+		(start 5.7 2.75)
+		(end 5.7 2.17)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5bda0d21-042b-4b68-8886-b1e16c848991")
+	)
+	(fp_circle
+		(center 3.55 -3.5)
+		(end 3.65 -3.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "9d0c3091-e0b1-4fd1-8fbf-82d658209422")
+	)
+	(fp_line
+		(start -6.15 -3)
+		(end -6.15 3.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a09b70c9-79cd-4107-bcab-1c1b3633269f")
+	)
+	(fp_line
+		(start -6.15 3.2)
+		(end 6.15 3.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b7e94570-745f-4598-bfaa-d42cafec9ede")
+	)
+	(fp_line
+		(start 6.15 -3)
+		(end -6.15 -3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ce0b2df7-f5ca-4a5a-ac20-9219157922fc")
+	)
+	(fp_line
+		(start 6.15 3.2)
+		(end 6.15 -3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f03ad181-0041-49b9-8096-21f3b6ba31a8")
+	)
+	(fp_line
+		(start -5.7 -2.75)
+		(end -5.7 2.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "92303651-2046-4ad4-8fd2-1bcbb6af4966")
+	)
+	(fp_line
+		(start -5.7 -2.75)
+		(end 5.7 -2.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "19e2e923-8d99-42c3-b45f-01d29d116717")
+	)
+	(fp_line
+		(start -5.7 2.75)
+		(end 5.7 2.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f0d57a5e-84da-4928-b0dd-41f883edd24e")
+	)
+	(fp_line
+		(start 5.7 -2.75)
+		(end 5.7 2.75)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "238fe898-1526-4068-95fc-23f924d62080")
+	)
+	(fp_circle
+		(center 3.55 -3.5)
+		(end 3.65 -3.5)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "f8e2ce0e-f811-43bc-bf1a-d3bb72f774f2")
+	)
+	(pad "1" smd rect
+		(at 3.55 -1.425)
+		(size 0.6 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "0237957f-2e36-4879-96f3-0bcdc40fbf19")
+	)
+	(pad "2" smd rect
+		(at 2.45 -1.425)
+		(size 0.6 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "68aa8333-417b-4cfd-b476-afc7fabd40a3")
+	)
+	(pad "3" smd rect
+		(at 1.35 -1.425)
+		(size 0.6 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "7f03d5b4-fe53-409b-a095-050d91f596b8")
+	)
+	(pad "4" smd rect
+		(at 0.25 -1.425)
+		(size 0.6 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "5a330f8d-8607-4f47-b254-bb81d1f90714")
+	)
+	(pad "5" smd rect
+		(at -0.85 -1.425)
+		(size 0.6 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "6c3b3c77-0feb-406f-adc6-62fb69faa756")
+	)
+	(pad "6" smd rect
+		(at -1.95 -1.425)
+		(size 0.6 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "c68c4122-0c42-4bc0-9a52-1429c1679b54")
+	)
+	(pad "7" smd rect
+		(at -3.05 -1.425)
+		(size 0.6 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "db33dc71-b67c-4c53-bc4e-fa5d6854b099")
+	)
+	(pad "8" smd rect
+		(at -4.15 -1.425)
+		(size 0.6 1.25)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "bad59ff3-a462-42ad-b7eb-0604920ef7b3")
+	)
+	(pad "DET_1" smd rect
+		(at 4.475 2.525)
+		(size 0.95 0.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "dd18f57c-6ba5-447f-9b39-43e585238cd1")
+	)
+	(pad "DET_2" smd rect
+		(at 5.4 1.55)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "b5b9a542-7232-4107-a77d-0d2a5165ecf4")
+	)
+	(pad "S1" smd rect
+		(at -5.3 1.055)
+		(size 1.2 3.79)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "f69fc8fd-3903-413b-a0e7-8292daa57084")
+	)
+	(pad "S2" smd rect
+		(at 5.175 0.3)
+		(size 1.45 1.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "ec25878f-a992-4d6d-98df-f32e409a23b9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Models/10067099-200LF.step"
+		(offset
+			(xyz 0 2 1.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
