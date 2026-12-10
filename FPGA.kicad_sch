@@ -3812,7 +3812,7 @@
 	)
 	(rectangle
 		(start 13.97 13.97)
-		(end 309.88 90.17)
+		(end 341.63 90.17)
 		(stroke
 			(width 0.254)
 			(type dash)
@@ -3835,16 +3835,22 @@
 		(uuid "ecc20a21-1581-479a-b0cc-89e80107516d")
 	)
 	(junction
+		(at 210.82 30.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "04e08786-33e6-4c1a-ae04-fc6a9fda5bd4")
+	)
+	(junction
 		(at 134.62 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "06342b7a-8c62-4b78-a43a-a7114f0cf7a4")
 	)
 	(junction
-		(at 198.12 43.18)
+		(at 198.12 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0c67dccb-d15d-4ae6-9ea2-4b2d3a0d20cf")
+		(uuid "0d04ebf5-2b80-491d-a5c6-d914d7aa0fe6")
 	)
 	(junction
 		(at 172.72 43.18)
@@ -3925,6 +3931,12 @@
 		(uuid "476dcd0c-cca0-4259-99a5-2aea43e44637")
 	)
 	(junction
+		(at 223.52 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4976b4ab-ae2f-4486-881e-87f07654a751")
+	)
+	(junction
 		(at 109.22 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3967,7 +3979,7 @@
 		(uuid "6a588019-7483-4b92-a0f5-9534403ec974")
 	)
 	(junction
-		(at 281.94 30.48)
+		(at 303.53 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d267b78-76d9-42bd-9456-8b1f4216bee9")
@@ -3991,19 +4003,19 @@
 		(uuid "772a829c-1f2f-47fa-9309-228758716cd3")
 	)
 	(junction
-		(at 198.12 30.48)
+		(at 223.52 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "88e33bd2-5d32-4590-b309-ceb69da33eb4")
+		(uuid "7b8ae156-e35d-435a-92be-e79c6eeed6ff")
 	)
 	(junction
-		(at 256.54 43.18)
+		(at 278.13 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8c02cc04-188f-41a6-ac54-b75652711d67")
 	)
 	(junction
-		(at 243.84 43.18)
+		(at 265.43 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "93ba5757-2c5c-40db-85a6-fefee01c2ff0")
@@ -4045,13 +4057,19 @@
 		(uuid "a0ce4fae-f2f5-47e6-a4a6-f298f9c58fd8")
 	)
 	(junction
+		(at 198.12 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a97a940a-889f-479f-888e-959635a0f229")
+	)
+	(junction
 		(at 185.42 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b78680ac-88b4-43f2-a15d-1e74fc577d19")
 	)
 	(junction
-		(at 243.84 30.48)
+		(at 265.43 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b78edcce-db11-458e-b47c-2dd306cbb5e2")
@@ -4069,7 +4087,7 @@
 		(uuid "bf5e0b66-ff53-4090-9d02-fc5ced43a226")
 	)
 	(junction
-		(at 281.94 43.18)
+		(at 303.53 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c10a0051-1efb-4dd7-80da-e28ccf911967")
@@ -4105,7 +4123,13 @@
 		(uuid "cf2a1f05-9750-4c18-9e8a-f2607eafdbca")
 	)
 	(junction
-		(at 256.54 30.48)
+		(at 210.82 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0a70682-05be-458a-98b6-7f566ccaf371")
+	)
+	(junction
+		(at 278.13 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d2e34c77-c50c-4108-b2d9-af25cd97b060")
@@ -4123,7 +4147,7 @@
 		(uuid "d8ff32f3-1f05-4dd1-a7d6-7793894abb43")
 	)
 	(junction
-		(at 269.24 30.48)
+		(at 290.83 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e32171ea-5f37-443d-8f07-c14541db71a7")
@@ -4141,7 +4165,7 @@
 		(uuid "e7923e57-801c-48ac-8eb7-edc6020dc8fa")
 	)
 	(junction
-		(at 269.24 43.18)
+		(at 290.83 43.18)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ec3a9ace-3a41-4349-836b-f8d29c927bfa")
@@ -4177,7 +4201,7 @@
 		(uuid "f3a34876-67db-4244-8358-a4e3d728422b")
 	)
 	(junction
-		(at 294.64 30.48)
+		(at 316.23 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f7797de1-55c2-492a-8356-907c24710e4c")
@@ -4204,7 +4228,17 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 26.67) (xy 228.6 30.48)
+			(xy 223.52 30.48) (xy 236.22 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02c59fc8-c01d-4d3f-ab5d-33a9e8e6fd5f")
+	)
+	(wire
+		(pts
+			(xy 250.19 26.67) (xy 250.19 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4224,7 +4258,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 30.48) (xy 281.94 33.02)
+			(xy 303.53 30.48) (xy 303.53 33.02)
 		)
 		(stroke
 			(width 0)
@@ -4254,7 +4288,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 30.48) (xy 198.12 33.02)
+			(xy 210.82 30.48) (xy 210.82 33.02)
 		)
 		(stroke
 			(width 0)
@@ -4314,7 +4348,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 30.48) (xy 256.54 33.02)
+			(xy 278.13 30.48) (xy 278.13 33.02)
 		)
 		(stroke
 			(width 0)
@@ -4354,6 +4388,16 @@
 	)
 	(wire
 		(pts
+			(xy 198.12 30.48) (xy 210.82 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1fbac24c-13cb-49f2-aac7-16e367f96d2d")
+	)
+	(wire
+		(pts
 			(xy 160.02 30.48) (xy 160.02 33.02)
 		)
 		(stroke
@@ -4384,7 +4428,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 40.64) (xy 243.84 43.18)
+			(xy 265.43 40.64) (xy 265.43 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4394,7 +4438,17 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 30.48) (xy 281.94 30.48)
+			(xy 198.12 40.64) (xy 198.12 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2518a7a0-3fce-46a6-a4b4-a858ac59ae0d")
+	)
+	(wire
+		(pts
+			(xy 290.83 30.48) (xy 303.53 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4484,7 +4538,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 30.48) (xy 243.84 33.02)
+			(xy 265.43 30.48) (xy 265.43 33.02)
 		)
 		(stroke
 			(width 0)
@@ -4494,7 +4548,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 26.67) (xy 294.64 30.48)
+			(xy 316.23 26.67) (xy 316.23 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4564,7 +4618,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 30.48) (xy 256.54 30.48)
+			(xy 265.43 30.48) (xy 278.13 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4614,7 +4668,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 40.64) (xy 281.94 43.18)
+			(xy 303.53 40.64) (xy 303.53 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4744,7 +4798,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 40.64) (xy 256.54 43.18)
+			(xy 278.13 40.64) (xy 278.13 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4764,13 +4818,23 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 30.48) (xy 234.95 30.48)
+			(xy 250.19 30.48) (xy 256.54 30.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "5dc69680-b481-411a-9966-1c32a40ca1e7")
+	)
+	(wire
+		(pts
+			(xy 236.22 30.48) (xy 236.22 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60097ec3-8f59-420a-9578-586d3b09c2fd")
 	)
 	(wire
 		(pts
@@ -4894,7 +4958,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 30.48) (xy 210.82 30.48)
+			(xy 210.82 30.48) (xy 223.52 30.48)
 		)
 		(stroke
 			(width 0)
@@ -4904,7 +4968,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 43.18) (xy 243.84 45.72)
+			(xy 265.43 43.18) (xy 265.43 45.72)
 		)
 		(stroke
 			(width 0)
@@ -4934,7 +4998,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 43.18) (xy 210.82 43.18)
+			(xy 210.82 43.18) (xy 223.52 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5164,7 +5228,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 40.64) (xy 294.64 43.18)
+			(xy 316.23 40.64) (xy 316.23 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5174,7 +5238,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 30.48) (xy 210.82 33.02)
+			(xy 223.52 30.48) (xy 223.52 33.02)
 		)
 		(stroke
 			(width 0)
@@ -5191,6 +5255,16 @@
 			(type default)
 		)
 		(uuid "919904c9-42c7-4cca-8ae9-e3de87c3603a")
+	)
+	(wire
+		(pts
+			(xy 198.12 43.18) (xy 210.82 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92b464b9-9c86-41ce-8007-c611ecac11cd")
 	)
 	(wire
 		(pts
@@ -5244,7 +5318,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 30.48) (xy 269.24 33.02)
+			(xy 290.83 30.48) (xy 290.83 33.02)
 		)
 		(stroke
 			(width 0)
@@ -5344,7 +5418,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 43.18) (xy 294.64 43.18)
+			(xy 303.53 43.18) (xy 316.23 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5354,7 +5428,7 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 30.48) (xy 294.64 33.02)
+			(xy 316.23 30.48) (xy 316.23 33.02)
 		)
 		(stroke
 			(width 0)
@@ -5391,6 +5465,16 @@
 			(type default)
 		)
 		(uuid "b3bc5b8b-d0c3-45c3-b6ad-5c2943d348a2")
+	)
+	(wire
+		(pts
+			(xy 236.22 43.18) (xy 236.22 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6609814-ea8b-492d-aee0-25df763effaa")
 	)
 	(wire
 		(pts
@@ -5484,7 +5568,7 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 43.18) (xy 281.94 43.18)
+			(xy 290.83 43.18) (xy 303.53 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5534,7 +5618,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 30.48) (xy 269.24 30.48)
+			(xy 278.13 30.48) (xy 290.83 30.48)
 		)
 		(stroke
 			(width 0)
@@ -5554,7 +5638,7 @@
 	)
 	(wire
 		(pts
-			(xy 281.94 30.48) (xy 294.64 30.48)
+			(xy 303.53 30.48) (xy 316.23 30.48)
 		)
 		(stroke
 			(width 0)
@@ -5694,7 +5778,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 43.18) (xy 269.24 43.18)
+			(xy 278.13 43.18) (xy 290.83 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5824,7 +5908,7 @@
 	)
 	(wire
 		(pts
-			(xy 240.03 30.48) (xy 243.84 30.48)
+			(xy 261.62 30.48) (xy 265.43 30.48)
 		)
 		(stroke
 			(width 0)
@@ -5854,13 +5938,23 @@
 	)
 	(wire
 		(pts
-			(xy 269.24 40.64) (xy 269.24 43.18)
+			(xy 290.83 40.64) (xy 290.83 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "f3c33b71-7462-496e-8672-df3f8bf3411b")
+	)
+	(wire
+		(pts
+			(xy 198.12 30.48) (xy 198.12 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5908111-266f-4bdc-baaa-4c0fbab79f64")
 	)
 	(wire
 		(pts
@@ -5874,6 +5968,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 43.18) (xy 236.22 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8f77f38-4b87-4df4-9506-298395e8fa38")
+	)
+	(wire
+		(pts
 			(xy 134.62 74.93) (xy 134.62 77.47)
 		)
 		(stroke
@@ -5884,7 +5988,7 @@
 	)
 	(wire
 		(pts
-			(xy 210.82 43.18) (xy 210.82 40.64)
+			(xy 223.52 43.18) (xy 223.52 40.64)
 		)
 		(stroke
 			(width 0)
@@ -5904,7 +6008,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 40.64) (xy 198.12 43.18)
+			(xy 210.82 40.64) (xy 210.82 43.18)
 		)
 		(stroke
 			(width 0)
@@ -5914,7 +6018,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 43.18) (xy 256.54 43.18)
+			(xy 265.43 43.18) (xy 278.13 43.18)
 		)
 		(stroke
 			(width 0)
@@ -6420,7 +6524,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 269.24 36.83 0)
+		(at 290.83 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6429,7 +6533,7 @@
 		(fields_autoplaced yes)
 		(uuid "120cccf9-bc97-4543-95b9-be20fa3d8111")
 		(property "Reference" "C12"
-			(at 273.05 35.5599 0)
+			(at 294.64 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6438,7 +6542,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 273.05 38.0999 0)
+			(at 294.64 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6447,7 +6551,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 270.2052 40.64 0)
+			(at 291.7952 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6456,7 +6560,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 269.24 36.83 0)
+			(at 290.83 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6465,7 +6569,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 269.24 36.83 0)
+			(at 290.83 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6490,7 +6594,7 @@
 	)
 	(symbol
 		(lib_id "power:+2V5")
-		(at 228.6 26.67 0)
+		(at 250.19 26.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6499,7 +6603,7 @@
 		(fields_autoplaced yes)
 		(uuid "13026d5d-4228-464a-9db4-708adc178d50")
 		(property "Reference" "#PWR08"
-			(at 228.6 30.48 0)
+			(at 250.19 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6508,7 +6612,7 @@
 			)
 		)
 		(property "Value" "+2V5"
-			(at 228.6 21.59 0)
+			(at 250.19 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6516,7 +6620,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 228.6 26.67 0)
+			(at 250.19 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6525,7 +6629,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 228.6 26.67 0)
+			(at 250.19 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6534,7 +6638,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 228.6 26.67 0)
+			(at 250.19 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6765,78 +6869,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 185.42 36.83 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "22cf8f21-2f39-4962-a8b8-1f788fd3019d")
-		(property "Reference" "C7"
-			(at 189.23 35.5599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 189.23 38.0999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 186.3852 40.64 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 185.42 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 185.42 36.83 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "b312956b-33d8-4386-b538-1743c1ad4ab5")
-		)
-		(pin "2"
-			(uuid "a7724584-1a12-48da-8c0e-2ffe97ea0c57")
-		)
-		(instances
-			(project "ModularEmulator"
-				(path "/82be1943-b37d-49be-9dfa-a31bcf2b4a1f/d9c646f8-3346-4725-b7e1-5d319aef1011"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 243.84 45.72 0)
+		(at 265.43 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6845,7 +6879,7 @@
 		(fields_autoplaced yes)
 		(uuid "296febfb-405a-4ad3-9722-46ae040f9db5")
 		(property "Reference" "#PWR09"
-			(at 243.84 52.07 0)
+			(at 265.43 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6854,7 +6888,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 243.84 50.8 0)
+			(at 265.43 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6862,7 +6896,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 243.84 45.72 0)
+			(at 265.43 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6871,7 +6905,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 45.72 0)
+			(at 265.43 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6880,7 +6914,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 243.84 45.72 0)
+			(at 265.43 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7100,7 +7134,7 @@
 	)
 	(symbol
 		(lib_id "Project_Library:LFE5U-25F-7TG144C")
-		(at 288.29 158.75 0)
+		(at 248.92 213.36 0)
 		(unit 3)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7109,7 +7143,7 @@
 		(fields_autoplaced yes)
 		(uuid "3635a937-36af-4399-abde-779f5ced342f")
 		(property "Reference" "U1"
-			(at 288.29 140.97 0)
+			(at 248.92 195.58 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7117,7 +7151,7 @@
 			)
 		)
 		(property "Value" "LFE5U-25F-7TG144C"
-			(at 288.29 143.51 0)
+			(at 248.92 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7125,7 +7159,7 @@
 			)
 		)
 		(property "Footprint" "Project_Library:QFP50P2200X2200X160-144N"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7135,7 +7169,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7144,7 +7178,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7153,7 +7187,7 @@
 			)
 		)
 		(property "MF" "Lattice Semiconductor"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7163,7 +7197,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.6mm"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7173,7 +7207,7 @@
 			)
 		)
 		(property "CREATOR" "RODRIGO"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7183,7 +7217,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7193,7 +7227,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7203,7 +7237,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=eda"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7213,7 +7247,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7223,7 +7257,7 @@
 			)
 		)
 		(property "PARTREV" "September 2025"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7233,7 +7267,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7243,7 +7277,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=snap"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7253,7 +7287,7 @@
 			)
 		)
 		(property "MP" "LFE5U25F7TG144C"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7263,7 +7297,7 @@
 			)
 		)
 		(property "Description_1" "ECP5 Field Programmable Gate Array (FPGA) IC 98 1032192 24000 144-LQFP"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7273,7 +7307,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7283,7 +7317,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Lattice Semiconductor"
-			(at 288.29 158.75 0)
+			(at 248.92 213.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7867,7 +7901,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 294.64 36.83 0)
+		(at 316.23 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -7876,7 +7910,7 @@
 		(fields_autoplaced yes)
 		(uuid "3c32901a-3d87-4363-9bdd-0a8cdc172713")
 		(property "Reference" "C16"
-			(at 298.45 35.5599 0)
+			(at 320.04 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7885,7 +7919,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 298.45 38.0999 0)
+			(at 320.04 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7894,7 +7928,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 295.6052 40.64 0)
+			(at 317.1952 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7903,7 +7937,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 294.64 36.83 0)
+			(at 316.23 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -7912,7 +7946,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 294.64 36.83 0)
+			(at 316.23 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8275,7 +8309,7 @@
 	)
 	(symbol
 		(lib_id "Project_Library:LFE5U-25F-7TG144C")
-		(at 288.29 193.04 0)
+		(at 248.92 247.65 0)
 		(unit 2)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -8284,7 +8318,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f208dba-fb5c-4a6e-956f-1eed1f20477e")
 		(property "Reference" "U1"
-			(at 288.29 177.8 0)
+			(at 248.92 232.41 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8292,7 +8326,7 @@
 			)
 		)
 		(property "Value" "LFE5U-25F-7TG144C"
-			(at 288.29 180.34 0)
+			(at 248.92 234.95 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8300,7 +8334,7 @@
 			)
 		)
 		(property "Footprint" "Project_Library:QFP50P2200X2200X160-144N"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8310,7 +8344,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8319,7 +8353,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8328,7 +8362,7 @@
 			)
 		)
 		(property "MF" "Lattice Semiconductor"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8338,7 +8372,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.6mm"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8348,7 +8382,7 @@
 			)
 		)
 		(property "CREATOR" "RODRIGO"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8358,7 +8392,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8368,7 +8402,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8378,7 +8412,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=eda"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8388,7 +8422,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8398,7 +8432,7 @@
 			)
 		)
 		(property "PARTREV" "September 2025"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8408,7 +8442,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8418,7 +8452,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=snap"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8428,7 +8462,7 @@
 			)
 		)
 		(property "MP" "LFE5U25F7TG144C"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8438,7 +8472,7 @@
 			)
 		)
 		(property "Description_1" "ECP5 Field Programmable Gate Array (FPGA) IC 98 1032192 24000 144-LQFP"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8448,7 +8482,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8458,7 +8492,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Lattice Semiconductor"
-			(at 288.29 193.04 0)
+			(at 248.92 247.65 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9957,7 +9991,7 @@
 	)
 	(symbol
 		(lib_id "power:+2V5")
-		(at 294.64 26.67 0)
+		(at 316.23 26.67 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9966,7 +10000,7 @@
 		(fields_autoplaced yes)
 		(uuid "6db05416-054b-4708-b629-3ebe5857bdd7")
 		(property "Reference" "#PWR02"
-			(at 294.64 30.48 0)
+			(at 316.23 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9975,7 +10009,7 @@
 			)
 		)
 		(property "Value" "VCCAUX"
-			(at 294.64 21.59 0)
+			(at 316.23 21.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9983,7 +10017,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 294.64 26.67 0)
+			(at 316.23 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9992,7 +10026,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 294.64 26.67 0)
+			(at 316.23 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10001,7 +10035,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+2V5\""
-			(at 294.64 26.67 0)
+			(at 316.23 26.67 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10435,7 +10469,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 281.94 36.83 0)
+		(at 303.53 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -10444,7 +10478,7 @@
 		(fields_autoplaced yes)
 		(uuid "89dd5902-e288-48ed-a445-5714ce5c31f4")
 		(property "Reference" "C13"
-			(at 285.75 35.5599 0)
+			(at 307.34 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10453,7 +10487,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 285.75 38.0999 0)
+			(at 307.34 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10462,7 +10496,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 282.9052 40.64 0)
+			(at 304.4952 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10471,7 +10505,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 281.94 36.83 0)
+			(at 303.53 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10480,7 +10514,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 281.94 36.83 0)
+			(at 303.53 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10645,6 +10679,76 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 236.22 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "91f04227-8582-44de-bfa6-1814d48ca2e8")
+		(property "Reference" "C71"
+			(at 240.03 35.5599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 240.03 38.0999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 237.1852 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 236.22 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 236.22 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1cb56221-e27a-47d1-b430-6f32e5a882b0")
+		)
+		(pin "2"
+			(uuid "525ba17c-c1d6-499f-bb3d-a9f4a3df5e54")
+		)
+		(instances
+			(project "Modular-Emulator"
+				(path "/82be1943-b37d-49be-9dfa-a31bcf2b4a1f/d9c646f8-3346-4725-b7e1-5d319aef1011"
+					(reference "C71")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 109.22 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10715,16 +10819,16 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 198.12 36.83 0)
+		(at 185.42 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "9e86105d-7a8d-43c2-a45f-8b10d77582f6")
-		(property "Reference" "C8"
-			(at 201.93 35.5599 0)
+		(uuid "96c8061e-ff1f-4d51-b0fc-4e76d2465425")
+		(property "Reference" "C7"
+			(at 189.23 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10732,8 +10836,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10uF"
-			(at 201.93 38.0999 0)
+		(property "Value" "100nF"
+			(at 189.23 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10741,8 +10845,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 199.0852 40.64 0)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 186.3852 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10751,7 +10855,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 198.12 36.83 0)
+			(at 185.42 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10760,7 +10864,77 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 198.12 36.83 0)
+			(at 185.42 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "20a78224-bbf8-4e3f-8b5a-ffaa91d32501")
+		)
+		(pin "2"
+			(uuid "341cbca0-3359-43ae-a743-b28d9271dda6")
+		)
+		(instances
+			(project "Modular-Emulator"
+				(path "/82be1943-b37d-49be-9dfa-a31bcf2b4a1f/d9c646f8-3346-4725-b7e1-5d319aef1011"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 210.82 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9e86105d-7a8d-43c2-a45f-8b10d77582f6")
+		(property "Reference" "C8"
+			(at 214.63 35.5599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 214.63 38.0999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 211.7852 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 210.82 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 210.82 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11193,7 +11367,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 256.54 36.83 0)
+		(at 278.13 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11202,7 +11376,7 @@
 		(fields_autoplaced yes)
 		(uuid "b31e53fb-38a5-47fc-8aff-ba0f93901811")
 		(property "Reference" "C11"
-			(at 260.35 35.5599 0)
+			(at 281.94 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11211,7 +11385,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 260.35 38.0999 0)
+			(at 281.94 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11220,7 +11394,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 257.5052 40.64 0)
+			(at 279.0952 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11229,7 +11403,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 256.54 36.83 0)
+			(at 278.13 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11238,7 +11412,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 256.54 36.83 0)
+			(at 278.13 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11263,7 +11437,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 243.84 36.83 0)
+		(at 265.43 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -11272,7 +11446,7 @@
 		(fields_autoplaced yes)
 		(uuid "b3d16537-25d9-4a45-be48-5cf92c1bca22")
 		(property "Reference" "C10"
-			(at 247.65 35.5599 0)
+			(at 269.24 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11281,7 +11455,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 247.65 38.0999 0)
+			(at 269.24 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11290,7 +11464,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 244.8052 40.64 0)
+			(at 266.3952 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11299,7 +11473,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 243.84 36.83 0)
+			(at 265.43 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11308,7 +11482,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 243.84 36.83 0)
+			(at 265.43 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12174,7 +12348,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 210.82 36.83 0)
+		(at 223.52 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12183,7 +12357,7 @@
 		(fields_autoplaced yes)
 		(uuid "c92f0ebc-b03f-4a74-91f6-81e6e13dbc78")
 		(property "Reference" "C9"
-			(at 214.63 35.5599 0)
+			(at 227.33 35.5599 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12192,7 +12366,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 214.63 38.0999 0)
+			(at 227.33 38.0999 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12201,7 +12375,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 211.7852 40.64 0)
+			(at 224.4852 40.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12210,7 +12384,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 210.82 36.83 0)
+			(at 223.52 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12219,7 +12393,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 210.82 36.83 0)
+			(at 223.52 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12244,7 +12418,7 @@
 	)
 	(symbol
 		(lib_id "Project_Library:LFE5U-25F-7TG144C")
-		(at 222.25 207.01 0)
+		(at 248.92 180.34 0)
 		(unit 6)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12253,7 +12427,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb129452-d1b8-4efc-8523-b45f1f4c1622")
 		(property "Reference" "U1"
-			(at 222.25 194.31 0)
+			(at 248.92 167.64 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12261,7 +12435,7 @@
 			)
 		)
 		(property "Value" "LFE5U-25F-7TG144C"
-			(at 222.25 196.85 0)
+			(at 248.92 170.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12269,7 +12443,7 @@
 			)
 		)
 		(property "Footprint" "Project_Library:QFP50P2200X2200X160-144N"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12279,7 +12453,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12288,7 +12462,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12297,7 +12471,7 @@
 			)
 		)
 		(property "MF" "Lattice Semiconductor"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12307,7 +12481,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.6mm"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12317,7 +12491,7 @@
 			)
 		)
 		(property "CREATOR" "RODRIGO"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12327,7 +12501,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12337,7 +12511,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12347,7 +12521,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=eda"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12357,7 +12531,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12367,7 +12541,7 @@
 			)
 		)
 		(property "PARTREV" "September 2025"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12377,7 +12551,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12387,7 +12561,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=snap"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12397,7 +12571,7 @@
 			)
 		)
 		(property "MP" "LFE5U25F7TG144C"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12407,7 +12581,7 @@
 			)
 		)
 		(property "Description_1" "ECP5 Field Programmable Gate Array (FPGA) IC 98 1032192 24000 144-LQFP"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12417,7 +12591,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12427,7 +12601,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Lattice Semiconductor"
-			(at 222.25 207.01 0)
+			(at 248.92 180.34 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13085,7 +13259,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead_Small")
-		(at 237.49 30.48 90)
+		(at 259.08 30.48 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13094,7 +13268,7 @@
 		(fields_autoplaced yes)
 		(uuid "dc312bbd-5c6c-4d8b-aa04-dd901e5da547")
 		(property "Reference" "FB1"
-			(at 237.4519 24.13 90)
+			(at 259.0419 24.13 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13102,7 +13276,7 @@
 			)
 		)
 		(property "Value" "120R@100 MHz"
-			(at 237.4519 26.67 90)
+			(at 259.0419 26.67 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13110,7 +13284,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 237.49 32.258 90)
+			(at 259.08 32.258 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13119,7 +13293,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 237.49 30.48 0)
+			(at 259.08 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13128,7 +13302,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead, small symbol"
-			(at 237.49 30.48 0)
+			(at 259.08 30.48 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13565,7 +13739,7 @@
 	)
 	(symbol
 		(lib_id "Project_Library:LFE5U-25F-7TG144C")
-		(at 222.25 142.24 0)
+		(at 248.92 115.57 0)
 		(unit 4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13573,7 +13747,7 @@
 		(dnp no)
 		(uuid "f3b0270e-2833-4ade-9eed-56691335fa0d")
 		(property "Reference" "U1"
-			(at 222.25 127 0)
+			(at 248.92 100.33 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13581,7 +13755,7 @@
 			)
 		)
 		(property "Value" "LFE5U-25F-7TG144C"
-			(at 222.25 129.54 0)
+			(at 248.92 102.87 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13589,7 +13763,7 @@
 			)
 		)
 		(property "Footprint" "Project_Library:QFP50P2200X2200X160-144N"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13599,7 +13773,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13608,7 +13782,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13617,7 +13791,7 @@
 			)
 		)
 		(property "MF" "Lattice Semiconductor"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13627,7 +13801,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.6mm"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13637,7 +13811,7 @@
 			)
 		)
 		(property "CREATOR" "RODRIGO"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13647,7 +13821,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13657,7 +13831,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13667,7 +13841,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=eda"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13677,7 +13851,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13687,7 +13861,7 @@
 			)
 		)
 		(property "PARTREV" "September 2025"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13697,7 +13871,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13707,7 +13881,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=snap"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13717,7 +13891,7 @@
 			)
 		)
 		(property "MP" "LFE5U25F7TG144C"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13727,7 +13901,7 @@
 			)
 		)
 		(property "Description_1" "ECP5 Field Programmable Gate Array (FPGA) IC 98 1032192 24000 144-LQFP"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13737,7 +13911,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13747,7 +13921,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Lattice Semiconductor"
-			(at 222.25 142.24 0)
+			(at 248.92 115.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14265,7 +14439,7 @@
 	)
 	(symbol
 		(lib_id "Project_Library:LFE5U-25F-7TG144C")
-		(at 222.25 175.26 0)
+		(at 248.92 148.59 0)
 		(unit 5)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14274,7 +14448,7 @@
 		(fields_autoplaced yes)
 		(uuid "f5314bf9-a168-4a02-923d-a4bf68b3689d")
 		(property "Reference" "U1"
-			(at 222.25 160.02 0)
+			(at 248.92 133.35 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14282,7 +14456,7 @@
 			)
 		)
 		(property "Value" "LFE5U-25F-7TG144C"
-			(at 222.25 162.56 0)
+			(at 248.92 135.89 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14290,7 +14464,7 @@
 			)
 		)
 		(property "Footprint" "Project_Library:QFP50P2200X2200X160-144N"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14300,7 +14474,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14309,7 +14483,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14318,7 +14492,7 @@
 			)
 		)
 		(property "MF" "Lattice Semiconductor"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14328,7 +14502,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.6mm"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14338,7 +14512,7 @@
 			)
 		)
 		(property "CREATOR" "RODRIGO"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14348,7 +14522,7 @@
 			)
 		)
 		(property "Price" "None"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14358,7 +14532,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14368,7 +14542,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=eda"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14378,7 +14552,7 @@
 			)
 		)
 		(property "STANDARD" "IPC-7351B"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14388,7 +14562,7 @@
 			)
 		)
 		(property "PARTREV" "September 2025"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14398,7 +14572,7 @@
 			)
 		)
 		(property "VERIFIER" ""
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14408,7 +14582,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/LFE5U25F7TG144C/Lattice+Semiconductor/view-part/?ref=snap"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14418,7 +14592,7 @@
 			)
 		)
 		(property "MP" "LFE5U25F7TG144C"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14428,7 +14602,7 @@
 			)
 		)
 		(property "Description_1" "ECP5 Field Programmable Gate Array (FPGA) IC 98 1032192 24000 144-LQFP"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14438,7 +14612,7 @@
 			)
 		)
 		(property "Availability" "In Stock"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14448,7 +14622,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Lattice Semiconductor"
-			(at 222.25 175.26 0)
+			(at 248.92 148.59 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15664,6 +15838,75 @@
 			(project "ModularEmulator"
 				(path "/82be1943-b37d-49be-9dfa-a31bcf2b4a1f/d9c646f8-3346-4725-b7e1-5d319aef1011"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 198.12 36.83 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "febdeebc-6229-486f-91b1-3e58a98267b0")
+		(property "Reference" "C72"
+			(at 201.93 35.5599 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 201.93 38.0999 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 199.0852 40.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 198.12 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 198.12 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "66d96349-d6d9-4f8c-9b85-6728edde5657")
+		)
+		(pin "2"
+			(uuid "8c035b1a-f564-4291-95ba-f10e76c533f5")
+		)
+		(instances
+			(project "Modular-Emulator"
+				(path "/82be1943-b37d-49be-9dfa-a31bcf2b4a1f/d9c646f8-3346-4725-b7e1-5d319aef1011"
+					(reference "C72")
 					(unit 1)
 				)
 			)

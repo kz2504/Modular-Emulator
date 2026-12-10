@@ -741,6 +741,14 @@
     [
       "2cec2f84-f2a9-4da5-bf03-13dc35d8ae17",
       "SDRAM"
+    ],
+    [
+      "8ec56fb5-7e69-4cee-8195-b0997922dcad",
+      "Flash"
+    ],
+    [
+      "0779a79c-b623-4fa0-8e65-10988b403e58",
+      "Peripheral Management MCU"
     ]
   ],
   "text_variables": {}
